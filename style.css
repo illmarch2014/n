@@ -1,0 +1,286 @@
+:root {
+	--accent: #6278b4;
+	--secondary-bg: #ddf9ff;
+	--accent-bg: #535353;
+	--accent-rg: #3a2e2e;
+}
+
+*,
+*::after,
+*::before {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+ul,
+ol {
+	list-style: none;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+	display: inline-block;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	width: 100%;
+}
+
+address {
+	font-style: normal;
+}
+
+body {
+	font-family: 'Jost', sans-serif;
+	font-weight: 500;
+	color: #3a2e2e;
+	font-size: 20px;
+	background-color: #fbfcff;
+}
+
+.container {
+	max-width: 1440px;
+	margin: 0 auto;
+	padding: 0 160px;
+}
+
+/* Header */
+
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 32px 0;
+}
+.header-logo {
+	display: flex;
+	align-items: center;
+	font-size: 36px;
+	font-weight: 700;
+	color: var(--accent);
+}
+.header-nav-list {
+	display: flex;
+	gap: 64px;
+}
+.header-nav-list a {
+	font-size: 24px;
+	font-weight: 700;
+}
+
+/* !Hero */
+.hero {
+	background-color: var(--secondary-bg);
+	padding-bottom: 48px;
+}
+.hero-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+.hero-text-wrapper {
+	max-width: 562px;
+}
+.hero-subtitle {
+	font-size: 24px;
+	font-weight: 600;
+	color: var(--accent);
+	margin-bottom: 16px;
+}
+.hero-title {
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 1.03;
+	margin-bottom: 16px;
+}
+.hero-text {
+	line-height: 1.53;
+	margin-bottom: 32px;
+}
+.hero-btn {
+	border: none;
+	background-color: var(--accent);
+	color: #fff;
+	font-weight: 900;
+	font-size: 20px;
+	line-height: 1.53;
+	padding: 16px 22px;
+	border-radius: 9999px;
+	box-shadow: 0px 4px 10px rgb(0, 0, 0, 0.25);
+	cursor: pointer;
+}
+
+/* !Services! */
+.service {
+	padding: 24px 0 52px;
+}
+.services-title {
+	max-width: 350px;
+	margin: 0 auto 46px;
+	padding-bottom: 18px;
+	border-bottom: 4px solid var(--accent);
+	text-align: center;
+	font-size: 48px;
+	font-weight: 600;
+}
+.services-title span {
+	color: var(--accent);
+}
+.services-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 58px;
+}
+.services-item {
+	display: flex;
+	gap: 15px;
+	flex-basis: calc((100% - 2 * 58px) / 3);
+}
+.services-img {
+	width: 49px;
+	height: 49px;
+}
+.services-title {
+	padding-top: 6px;
+	font-size: 48px;
+	font-weight: 600;
+	line-height: 1.53;
+	margin-bottom: 25px;
+}
+.service-title {
+	font-weight: 400;
+	font-size: 24px;
+	color: var(--accent-rg);
+}
+.service-title span {
+	font-weight: 500;
+}
+.service-title span {
+	font-weight: 400;
+	color: var(--accent);
+}
+.service-description {
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.53;
+	padding-top: 25px;
+}
+
+/* !Work! */
+
+.work {
+	background-color: var(--secondary-bg);
+	padding: 32px 0px;
+}
+.work-wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 15px;
+	gap: 28px;
+}
+.work-text-wrapper {
+	max-width: 358px;
+	padding-top: 68px;
+}
+.work-title {
+	font-size: 48px;
+	color: var(--accent);
+	font-weight: 900;
+	line-height: 1.53;
+	margin-bottom: 28px;
+}
+.work-text {
+	line-height: auto;
+	font-size: 20px;
+	font-weight: 500;
+	margin-bottom: 234px;
+	color: var(--accent-rg);
+}
+
+/* !Specialists! */
+.specialists-title {
+	max-width: 351px;
+	margin: 0 auto 39px;
+	padding-bottom: 18px;
+	border-bottom: 4px solid var(--accent);
+	text-align: center;
+	font-size: 48px;
+	font-weight: 600;
+}
+.specialists-title span {
+	color: var(--accent);
+}
+.specialists-title {
+	color: var(--accent-rg);
+}
+.specialists-list {
+	display: flex;
+	gap: 32px;
+	padding: 0 auto 160px;
+	margin: 40px;
+}
+.img-specialists {
+	width: 352px;
+	height: 414px;
+}
+.name-title {
+	justify-content: center;
+	text-align: center;
+	font-weight: 600;
+	font-size: 32px;
+	color: var(--accent-rg);
+	padding: 24px 25px;
+}
+
+/* !Footer! */
+.footer {
+	padding-top: 32px;
+	background-color: var(--accent-bg);
+}
+.footer-logo {
+	width: 224px;
+	height: 64px;
+}
+.footer-img {
+	width: 32px;
+	height: 32px;
+}
+.footer-title {
+	color: var(--secondary-bg);
+	font-weight: 400;
+	width: 244px;
+	height: 58px;
+}
+.container-footer {
+	display: flex;
+	justify-content: space-between;
+}
+.footer-overview {
+	display: flex;
+	justify-content: space-evenly;
+	padding-left: 0px;
+	padding-top: 32px;
+	padding-bottom: 73px;
+	gap: 22px;
+}
+.containerr {
+	color: var(--secondary-bg);
+	width: 109px;
+	height: 35px;
+}
+.footer-title-h2 {
+	color: var(--secondary-bg);
+	font-weight: 500;
+	font-size: 24px;
+	padding-left: 10px;
+	padding-top: 32px;
+	padding-bottom: 32px;
+}
+.footer-title {
+	font-weight: 400;
+}
